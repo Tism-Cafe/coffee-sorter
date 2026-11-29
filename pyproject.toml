@@ -2,6 +2,8 @@
 name = "coffee-sorter"
 version = "0.1.0"
 description = "MacBook-controlled Arduino and computer vision pipeline for coffee bean sorting"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
 requires-python = ">=3.9"
 dependencies = [
     "mediapipe>=1.2.3",

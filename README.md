@@ -54,3 +54,7 @@ uv run python -m vision.gesture_trigger --mock
 ```
 
 > **macOS note:** The first time you run a webcam script, macOS will ask for Camera permission for your terminal app.
+
+## License
+
+This project is licensed under the GNU Affero General Public License v3.0 ([AGPL-3.0-only](LICENSE)).
