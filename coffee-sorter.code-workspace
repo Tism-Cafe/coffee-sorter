@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "coffee-sorter",
+      "path": "."
+    },
+    {
+      "name": "arduino (PlatformIO)",
+      "path": "arduino"
+    }
+  ],
+  "settings": {}
+}

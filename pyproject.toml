@@ -1,0 +1,13 @@
+[project]
+name = "coffee-sorter"
+version = "0.1.0"
+description = "MacBook-controlled Arduino and computer vision pipeline for coffee bean sorting"
+requires-python = ">=3.9"
+dependencies = [
+    "mediapipe>=1.2.3",
+    "opencv-python>=4.9.0",
+    "pyserial>=3.5",
+]
+
+[tool.uv]
+package = false
